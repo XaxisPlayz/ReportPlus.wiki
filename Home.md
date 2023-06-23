@@ -1,6 +1,6 @@
 # ReportPlus Plugin
 
-![ReportPlus Logo](https://img.freepik.com/premium-vector/white-exclamation-mark-sign-red-circle-isolated-white-background_120819-332.jpg?w=740)
+![ReportPlus Logo](https://img.freepik.com/premium-vector/white-exclamation-mark-sign-red-circle-isolated-white-background_120819-332.jpg?w=150)
 
 The **ReportPlus** plugin is a powerful tool designed to handle player reporting on Minecraft servers. It provides administrators and moderators with a streamlined process for managing and addressing player reports efficiently. With a user-friendly interface and essential features, the plugin aims to enhance the overall gameplay experience and maintain a healthy community environment.
 
